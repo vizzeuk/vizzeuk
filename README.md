@@ -10,7 +10,7 @@ Disfruto todo el recorrido: pensar la idea, armar el equipo, construir el produc
 
 ## Lo que construyo
 
-**[Frank](https://www.tryfrank.app)**, CTO y cofundador. IA por voz para que los equipos practiquen las conversaciones difíciles antes de tenerlas: una persona de IA que reacciona como alguien real y un informe de cómo lo dijiste. Lidero el producto y al equipo técnico (Next.js, Supabase, voz en tiempo real, agentes con Claude en Amazon Bedrock y AWS).
+**[Frank](https://www.tryfrank.app)**, CTO y cofundador. IA por voz para que los equipos practiquen las conversaciones difíciles antes de tenerlas: una persona de IA que reacciona como alguien real y un informe de cómo lo dijiste. Lidero el producto y al equipo técnico (Next.js, PostgreSQL, voz en tiempo real, agentes con Claude en Amazon Bedrock y AWS).
 
 **[CADRE](https://www.cadre.cl)**, cofundador. Software a medida y automatizaciones con IA para empresas: apps web, CRM, dashboards, integraciones y flujos con n8n. Ahí nacieron [Electrificarte](https://electrificarte.com), el portal para elegir tu auto eléctrico en Chile, y proyectos como Eufórica y [Anamoure](https://anamoure.me).
 
@@ -41,8 +41,9 @@ Tus juegos de consola convertidos en apps nativas de Mac. No es un emulador: el 
 
 - 🏆 Ganamos **Red Bull Basement Chile 2026** entre más de 2.000 proyectos.
 - 🌎 **Top 40 mundial** en San Francisco, entre más de 140.000 ideas. Presenté ante líderes de Microsoft, Replit y GitHub, en mi primer viaje fuera de Chile.
+- 🏆 Ganamos **All in Chile Duoc UC 2026**, uno de los 4 proyectos ganadores entre más de 1.800.
+- 🎤 Speaker en **EtMday 2026**, en el espacio de Red Bull, donde además estuvimos con stand de Frank.
 - 🎤 Speaker en AWS Student Community Day Chile y expositor en el Summit de IA Aplicada de Duoc UC.
-- 🚀 Frank está en los programas de startups de AWS, NVIDIA y Cartesia.
 
 ## Lo que creo
 
