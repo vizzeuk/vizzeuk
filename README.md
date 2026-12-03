@@ -42,8 +42,9 @@ Tus juegos de consola convertidos en apps nativas de Mac. No es un emulador: el 
 - 🏆 Ganamos **Red Bull Basement Chile 2026** entre más de 2.000 proyectos.
 - 🌎 **Top 40 mundial** en San Francisco, entre más de 140.000 ideas. Presenté ante líderes de Microsoft, Replit y GitHub, en mi primer viaje fuera de Chile.
 - 🏆 Ganamos **All in Chile Duoc UC 2026**, uno de los 4 proyectos ganadores entre más de 1.800.
-- 🎤 Speaker en **EtMday 2026**, en el espacio de Red Bull, donde además estuvimos con stand de Frank.
-- 🎤 Speaker en AWS Student Community Day Chile y expositor en el Summit de IA Aplicada de Duoc UC.
+- 🎓 **Estudiante destacado 2026** de la Escuela de Informática y Telecomunicaciones de Duoc UC, por mi espíritu emprendedor.
+- 🎤 Expositor en **EtMday 2026**, en el espacio de Red Bull, donde además estuvimos con stand de Frank.
+- 🎤 Expositor en AWS Student Community Day Chile y en el Summit de IA Aplicada de Duoc UC.
 
 ## Lo que creo
 
