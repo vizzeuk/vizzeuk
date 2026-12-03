@@ -2,7 +2,7 @@
 
 ## Hola, soy Vicente
 
-Tengo 20 años, soy de Santiago de Chile y me mueve una cosa: **idear cosas y hacerlas reales**.
+Tengo 21 años, soy de Santiago de Chile y me mueve una cosa: **idear cosas y hacerlas reales**.
 
 Disfruto todo el recorrido: pensar la idea, armar el equipo, construir el producto y sostenerlo hasta que funciona. Emprender no es mi plan B, es mi forma de construir. Empecé vendiendo dulces en el colegio y ropa en la feria; hoy construyo con IA.
 
